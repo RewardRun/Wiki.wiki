@@ -21,7 +21,7 @@
 
 # Commits
 
-- Commits müssen folgende Syntax haben: *add: commit message* wobei add auch fix, update oder delete sein kann (add: neuen code hinzufügen, fix: bestehende probleme gefixt, update: bestehenden code aktualisieren, delete: code gelöscht), die commit message sollte mit kurzen Worten beschreiben was gemacht wurde
+- Commits müssen folgende Syntax haben: *added: commit message* wobei added auch fixed, changed, despreceted, removed, security, performance oder other sein kann (added: neuen code hinzufügen, fixed: bestehende probleme gefixt, changed: bestehenden code aktualisieren, despreceted: veraltet Code und warscheinlich bald entfernt, removed: code gelöscht, security: sicherheits fix, performance: performance steigerung, other: other), die commit message sollte mit kurzen Worten beschreiben was gemacht wurde
 - Wenn mehrere Arten von Operationen in einem Commit gemacht wurden dann mit Komma hintereinander schreiben (z.B. add: new code, fix: bug, update: existing code, delete: deleted code)
 - Am Ende einer jeden commit message muss das jeweils zugehörige Issue mit #{Zahl des Issues} verlinkt werden
 
