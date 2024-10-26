@@ -1,9 +1,9 @@
 # Issues
 
-- Issues werden erstellt für jede Funktion die hinzugefügt werden soll
+- Issues werden für jede Funktion die hinzugefügt werden soll erstellt
 - Issues werden mit den Labeln ~frontend, ~backend, ~DevOps oder ~GitLab  markiert um den Zuständigkeitsbereich zu markieren
 - Issues werden mit einem Milestone gekennzeichnet (%MVP  , %Final Release)
-- Issues werden den Personen assigned, die direkt dabei mitarbeiten
+- Issues werden den Personen zugeteilt, die direkt dabei mitarbeiten
 
 # Branches
 
@@ -17,7 +17,7 @@
 - Merge Requests mergen immer in den branch [develop](../tags/develop)
 - Merge Requests müssen so heißen wie die dazugehörigen Issues
 - Merge Requests werden mit den Labeln ~frontend  oder/und ~backend  markiert um den Zuständigkeitsbereich zu markieren
-- Merge Requests werden den Personen assigned, die direkt dabei mitarbeiten
+- Merge Requests werden den Personen zugeteilt, die direkt dabei mitarbeiten
 
 # Commits
 
@@ -27,4 +27,4 @@
 
 # Sprache
 
-- Alles bis auf die Wiki-Einträge wird in Englisch geführt
+- Alles außer den Wiki-Einträgen ist in englischer Sprache
