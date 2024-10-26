@@ -2,7 +2,7 @@
 
 - Issues werden erstellt für jede Funktion die hinzugefügt werden soll
 - Issues werden mit den Labeln ~frontend, ~backend, ~DevOps oder ~GitLab  markiert um den Zuständigkeitsbereich zu markieren
-- Issues werden mit einem Milestone gekennzeichnet (%"Erste fertige Version" , %"Finale Abgabe" )
+- Issues werden mit einem Milestone gekennzeichnet (%MVP  , %Final Release)
 - Issues werden den Personen assigned, die direkt dabei mitarbeiten
 
 # Branches
