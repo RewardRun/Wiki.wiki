@@ -6,7 +6,7 @@
 - [ ] Kurzbeschreibung
 - [ ] Bild für die Website
 
-**Werbeplakat-Upload:** `30.01.2025 8Uhr`
+**Werbeplakat-Upload:** `27.01.2025 8Uhr`
 
 **MI-Präsentationstag:** `29.01.2025`
 
