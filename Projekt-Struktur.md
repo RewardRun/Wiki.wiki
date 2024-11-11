@@ -3,8 +3,7 @@
 public                 # Ressourcen, die direkt vom Webserver bereitgestellt werden und über die URL zugänglich sind.
 src  
 ├── app                # Next.js App Router 
-│   └── [event]        # dynamischer Pfad für das Event (z.B. /medianight/) 
-│       ├── landing    # page.tsx für die Landing-Page mit der Erklärung  
+│   └── [event]        # dynamischer Pfad für das Event (z.B. /medianight/), enthält page.tsx für die landing page
 │       ├── rewards    # page.tsx für den Screen mit den Belohnungen 
 │       ├── scanner    # page.tsx für den Screen mit dem QR-Code Scanner
 │       └── map        # page.tsx für den Screen mit der Karte   
