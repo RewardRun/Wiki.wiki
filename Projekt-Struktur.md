@@ -13,6 +13,7 @@ src
 ├── hooks              # Benutzerdefinierte React-Hooks (z.B. useDebounce oder useCurrentUser)
 ├── services           # Externe Dienste und APIs  
 │   ├── api            # API-Dienstinteraktionen und -konfigurationen  
+│   ├── providers      # Kontexte, für die Verwaltung von Zuständen und die Bereitstellung von Funktionen (z.B. Color theme)
 │   └── i18n           # Internationalisierungs- und Lokalisierungsdienste  
 └── utils              # Hilfsfunktionen und Utilities
 ```
