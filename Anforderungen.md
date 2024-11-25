@@ -9,33 +9,36 @@ Die Anforderungen sind jeweils von oben (wichtig) nach unten (unwichtig) sortier
 ## Funktionale Anforderungen
 
 ### `Priorität 1`:
-1. **QR-Codes/Bilder scannen**
+1. **Möglichkeit um QR-Codes scannen**
 2. **Nutzung für User ohne Account möglich (evtl. Name angeben)**
 3. **Screen um anzuzeigen, dass alle Codes/Bilder gefunden wurden**
 ---
 ### `Priorität 2`:
 4. **Belohnungen freischalten**
 5. **Landing Page (zur Erklärung der App)**
-6. **Veranstaltungen erstellen** (für Veranstalter mit Account)
+6. **Karte der Veranstaltung**
+   - Übersicht über noch verfügbare Codes
+   - Hinweise wo die QR-Codes sind
+7. **Veranstaltungen erstellen** (für Veranstalter mit Account)
    - Titel + Beschreibung
    - Anzahl QR-Codes
    - Aussehen der QR-Codes
-7. **QR-Codes drucken können**
-   - evtl. Dokumenterstellung für den Druck
+
 
 ### `Priorität 3`:
 ---
-8. **Vorschau der Codes**
-9. **Statistiken für Veranstalter**
+8. **QR-Codes gestalten und drucken können**
+   - evtl. Dokumenterstellung für den Druck
+9. **Vorschau der QR-Codes**
+10. **Statistiken für Veranstalter**
    - Welcher QR-Code wie oft gescannt wurde?
    - In welchem Zeitraum wie oft?
-10. **Statistiken für User**
+11. **Statistiken für User**
     - Rang (z.B. Wievielter Nutzer, der den Code scannt)
 
 ### `Priorität 4`:
 ---
-11. **Event-Übersicht (weitere Events bzw. Events in der Umgebung)**
-12. **Hinweise (Wo ist der QR-Code?)**
+12. **Event-Übersicht (weitere Events bzw. Events in der Umgebung)**
 
 
 ## Nicht-funktionale Anforderungen
