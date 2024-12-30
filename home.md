@@ -28,4 +28,4 @@
 ---
 
 ### 🔗 Weitere Links
-- [Alle Seiten anzeigen][./pages]
+- [Alle Seiten anzeigen](./pages)
