@@ -1,5 +1,3 @@
-## 📚 Seitenverzeichnis
-
 📑 Dokumentationen 
 - [Anforderungen](./Anforderungen)
 - [ADRs - Architekturentscheidungen](./Doku%20ADRs)
