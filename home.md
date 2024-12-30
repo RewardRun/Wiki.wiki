@@ -24,4 +24,8 @@
 - [Projektbeschreibung](./Projektbeschreibung)
 - [Punkteverteilung aus SE3](./Punkteverteilung%20aus%20SE3)
 - [Termine](./Termine)
-- [Alle Seiten](./pages)
+
+---
+
+### 🔗 Weitere Links
+- [Alle Seiten anzeigen][./pages]
