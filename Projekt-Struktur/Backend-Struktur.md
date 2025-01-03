@@ -1,3 +1,4 @@
+**Backend:**
 public                    # Ressourcen, die vom Webserver bereitgestellt werden
 └── static                # Statische Dateien (z.B. JS, CSS) die vom Frontend verwendet werden (nur für Frontend)
   
