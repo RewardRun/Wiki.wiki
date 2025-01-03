@@ -1,4 +1,5 @@
 **Backend:**
+```
 public                    # Ressourcen, die vom Webserver bereitgestellt werden
 └── static                # Statische Dateien (z.B. JS, CSS) die vom Frontend verwendet werden (nur für Frontend)
   
@@ -71,3 +72,4 @@ src
     │                   └── RewardRepositoryTest.java        # Unit-Test für RewardRepository
     └── resources
         └── test-application.properties    # Konfiguration für Tests
+```
