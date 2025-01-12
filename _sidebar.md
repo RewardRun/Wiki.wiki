@@ -5,7 +5,7 @@
 - [Git-Vorgehen](./Doku%20Git%20Vorgehen)
 - [Schnittstellen](./Doku%20Schnittstellen)
 - [SOLID-Prinzipien](./Doku%20SOLID%20Prinzip)
-- [Gitlab-ci.yml](./Doku%20Doku-gitlab-ci.yml)
+- [Gitlab-ci.yml](./Doku-gitlab-ci.yml)
 
 ---
 
