@@ -1,6 +1,7 @@
 ---
 title: Doku gitlab ci.yml
 ---
+
 Dokumentation zur GitLab CI/CD Pipeline (`.gitlab-ci.yml`)
 
 Diese Dokumentation beschreibt die GitLab CI/CD Pipeline für das Projekt, wie sie im `.gitlab-ci.yml` definiert ist. Die Pipeline umfasst die Stufen `build`, `test`, `package` und `release` und verwendet Gradle für das Build- und Testmanagement.
