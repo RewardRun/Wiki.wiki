@@ -1,0 +1,82 @@
+---
+title: Doku gitlab ci.yml
+---
+Dokumentation zur GitLab CI/CD Pipeline (`.gitlab-ci.yml`)
+
+Diese Dokumentation beschreibt die GitLab CI/CD Pipeline für das Projekt, wie sie im `.gitlab-ci.yml` definiert ist. Die Pipeline umfasst die Stufen `build`, `test`, `package` und `release` und verwendet Gradle für das Build- und Testmanagement.
+
+Inhalt
+
+1. [Pipeline-Übersicht](#pipeline-übersicht)
+2. [Caching und Umgebungsvariablen](#caching-und-umgebungsvariablen)
+   - [Cache](#cache)
+   - [Umgebungsvariablen](#umgebungsvariablen)
+3. [Stufen der Pipeline](#stufen-der-pipeline)
+   - [Build](#build)
+   - [Test](#test)
+     - [Integrationstests](#integrationstests)
+     - [Unit-Tests](#unit-tests)
+4. [Bedingte Ausführungen](#bedingte-ausführungen)
+5. [Zusammenfassung](#zusammenfassung)
+
+
+
+Pipeline-Übersicht
+
+Die Pipeline besteht aus mehreren Stufen, die nacheinander ausgeführt werden:
+
+- **Build**: Kompiliert den Quellcode des Projekts.
+- **Test**: Führt Unit- und Integrationstests aus.
+- **Package**: Verpackt das Projekt (noch nicht im Beispiel enthalten).
+- **Release**: Baut und veröffentlicht Docker-Container (noch nicht im Beispiel enthalten).
+
+Die einzelnen Stufen werden als Jobs innerhalb der Pipeline definiert, die jeweils spezifische Aufgaben ausführen.
+
+
+
+### Caching und Umgebungsvariablen
+
+#### Cache
+
+- Der Cache wird verwendet, um Gradle-Caches und Wrapper-Dateien zu speichern. Dies ermöglicht es, Abhängigkeiten zwischen Builds wiederzuverwenden, was den Build-Prozess beschleunigt.
+
+
+Umgebungsvariablen
+
+- `GRADLE_OPTS`: Diese Umgebungsvariable wird gesetzt, um Gradle anzuweisen, den Daemon zu deaktivieren, was den Build-Prozess in einer CI/CD-Umgebung stabiler macht.
+
+
+
+
+### Stufen der Pipeline
+
+#### Build
+
+- **Zweck**: Kompiliert den Quellcode des Projekts.
+- **Image**: `gradle:jdk17`
+- **Aktionen**:
+  - Wechseln in das Verzeichnis `backend`.
+  - Ausführen von `./gradlew compileJava` für den Build des Quellcodes.
+
+
+#### Test
+
+Die Pipeline führt sowohl Unit- als auch Integrationstests aus. Dies wird durch zwei separate Jobs für `integration-tests` und `unit-tests` realisiert.
+
+##### Integrationstests
+
+- **Zweck**: Führt Integrationstests aus, die auf die entsprechenden Testklassen abzielen.
+- **Image**: `gradle:jdk17`
+- **Aktionen**:
+  - Wechseln in das Verzeichnis `backend`.
+  - Ausführen der Integrationstests mit dem Befehl `./gradlew test --tests 'de.rewardrun_backend.rewardrun_backend.UnitTests.IntegrationTests.*'`.
+
+
+
+##### Unit-Tests
+
+- **Zweck**: Führt Unit-Tests aus, die auf die entsprechenden Testklassen abzielen.
+- **Image**: `gradle:jdk17`
+- **Aktionen**:
+  - Wechseln in das Verzeichnis `backend`.
+  - Ausführen der Unit-Tests mit dem Befehl `./gradlew test --tests 'de.rewardrun_backend.rewardrun_backend.UnitTests.UnitTests.*'`.
