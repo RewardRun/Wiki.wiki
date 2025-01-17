@@ -153,65 +153,48 @@ Gewählte Option: **TypeScript**, da es eine bessere Typensicherheit, Wartbarkei
 - Das Projekt wird von der Typüberprüfung profitieren, was zu weniger Laufzeitfehlern und höherer Codequalität führt.
 - Das Team wird etwas Zeit investieren müssen, um sich in TypeScript einzuarbeiten, wird jedoch langfristig von den Vorteilen in Bezug auf Wartbarkeit und Produktivität profitieren.
 
-# 4. Architectural Decision Record: Verwendung von Next.js
+# 4. Architektur-Entscheidungsprotokoll (ADR): Entscheidung zwischen Next.js und React
 
-## Status
+## Kontext und Problemstellung
 
-**Entschieden**
+Wir müssen uns entscheiden, ob wir Next.js oder reines React für unser neues Webprojekt verwenden. Die Hauptkriterien sind Performance, SEO-Freundlichkeit, Entwicklungszeit und Skalierbarkeit.
 
-## Kontext
+## Betrachtete Optionen
 
-Wir entwickeln eine moderne Webanwendung, die sowohl eine optimale Nutzererfahrung als auch eine einfache Wartung und Skalierbarkeit bietet. Die Wahl des Tech-Stacks ist entscheidend, um diese Ziele zu erreichen.
+- **Next.js**
+- **Reines React**
 
-### Anforderungen
-1. **SEO-Optimierung**: Die Anwendung soll von Suchmaschinen gut indiziert werden.
-2. **Hohe Performance**: Schnelle Ladezeiten und flüssige Interaktionen sind erforderlich.
-3. **Entwicklerfreundlichkeit**: Der Stack soll Entwickler-Tools und Bibliotheken bieten, die die Produktivität fördern.
-4. **Flexibilität und Erweiterbarkeit**: Die Anwendung soll sich leicht um neue Funktionen erweitern lassen.
-5. **Community-Support**: Eine aktive Community und gute Dokumentation sind notwendig.
-
-## Entscheidung
-
-Wir haben uns entschieden, **Next.js** als Haupttechnologie für die Entwicklung der Anwendung zu verwenden.
+## Vor- und Nachteile der Optionen
 
 ### Next.js
-Next.js wird aufgrund seiner umfassenden Features gewählt:
-- **Server-Side Rendering (SSR)**: Hilft bei der Verbesserung der SEO und initialen Ladegeschwindigkeit.
-- **Static Site Generation (SSG)**: Ermöglicht die Generierung statischer Seiten für noch bessere Performance.
-- **API-Routen**: Vereinfachte Erstellung von Backend-Endpunkten innerhalb derselben Codebasis.
-- **Integriertes Routing**: Kein Bedarf an zusätzlicher Routing-Bibliothek.
-- **Bild-Optimierung**: Automatische Optimierung von Bildern für Web-Performance.
-- **Flexibilität durch React**: Nutzung von React als Basis für die komponentenbasierte Architektur.
+**Vorteile:**
+- Server-Side Rendering (SSR) und Static Site Generation (SSG) direkt integriert, was die SEO-Performance erheblich verbessert.
+- Integriertes Routing-System (Dateibasierend), wodurch die Konfiguration eines Routers entfällt.
+- Unterstützt Edge-Rendering und API-Routen, wodurch Backend-Funktionalitäten einfacher eingebaut werden können.
+- Gute Dokumentation und Unterstützung für gängige Anwendungsfälle.
+
+**Nachteile:**
+- Komplexität und Overhead, insbesondere wenn SSR/SSG nicht benötigt werden.
+- Kann für kleinere Projekte oder einfache SPAs überdimensioniert wirken.
+- Höherer Einstieg für Entwickler, die nur mit Client-Side Rendering (CSR) gearbeitet haben.
+
+### Reines React
+**Vorteile:**
+- Volle Kontrolle über die Anwendungsarchitektur und Konfiguration.
+- Keine vorgefertigten Einschränkungen oder Vorgaben von Frameworks.
+- Gut geeignet für kleinere Projekte oder Anwendungen, die primär CSR nutzen.
+
+**Nachteile:**
+- Fehlen von SSR/SSG-Funktionen, was die SEO-Performance beeinträchtigen kann.
+- Erfordert zusätzliche Bibliotheken und Konfiguration für Routing (z. B. React Router) oder State-Management.
+- Kann zu mehr Entwicklungsaufwand führen, da wichtige Funktionen wie SSR manuell implementiert werden müssen.
+
+## Entscheidungsergebnis
+
+**Gewählte Option:** **Next.js**, da es eine umfassendere Lösung bietet, die insbesondere bei Projekten mit SEO-Anforderungen, Performance-Bedürfnissen und serverseitigen Anforderungen sinnvoll ist. Zudem beschleunigen die integrierten Funktionen wie Routing und API-Routen die Entwicklung.
 
 ## Konsequenzen
 
-### Vorteile
-- **Verbesserte SEO** durch SSR und SSG.
-- **Skalierbare Architektur**, die sowohl serverseitige als auch statische Inhalte unterstützt.
-- **Reduzierte Time-to-Market**, da Next.js viele Funktionen "out-of-the-box" bietet.
-- **Flexibilität** durch die Verwendung von React, das eine Vielzahl von Integrationen ermöglicht.
-
-### Nachteile
-- **Lernkurve**: Entwickler, die mit SSR oder Next.js nicht vertraut sind, benötigen zusätzliche Schulung.
-- **Build-Komplexität**: Der Build-Prozess kann bei größeren Anwendungen komplex werden.
-- **Abhängigkeit von der Community**: Starke Abhängigkeit von der Weiterentwicklung durch die Open-Source-Community.
-
-## Alternativen
-- **Create React App (CRA)**: Bietet nicht die gleiche Performance und SEO-Optimierung wie Next.js.
-- **Gatsby**: Gut für statische Seiten, aber weniger flexibel für dynamische Anwendungen.
-- **Vue.js/Nuxt.js**: Wurde aufgrund der Teamexpertise und der stärkeren Verbreitung von React nicht gewählt.
-
-## Entscheidungskriterien
-
-| Kriterium                | Gewichtung | Bewertung Next.js | Bewertung Alternativen |
-|--------------------------|------------|--------------------|-------------------------|
-| SEO-Optimierung          | Hoch       | 10                 | 6                       |
-| Performance              | Hoch       | 9                  | 7                       |
-| Entwicklerfreundlichkeit | Mittel     | 8                  | 7                       |
-| Flexibilität             | Hoch       | 9                  | 6                       |
-| Community-Support        | Hoch       | 10                 | 7                       |
-
-## Fazit
-
-Next.js erfüllt die Anforderungen unseres Projekts optimal. Diese Entscheidung bietet eine Balance zwischen Performance, Flexibilität und Entwicklerfreundlichkeit. Wir gehen davon aus, dass diese Wahl die langfristige Skalierbarkeit und Wartbarkeit der Anwendung unterstützt.
-
+- Das Team wird sich mit den zusätzlichen Konzepten von Next.js (z. B. SSR, SSG, ISR) vertraut machen müssen.
+- Die Entwicklung von SEO-freundlichen und performanten Anwendungen wird durch die Funktionen von Next.js erleichtert.
+- Der initiale Overhead wird durch langfristige Wartbarkeit und Skalierbarkeit ausgeglichen.
