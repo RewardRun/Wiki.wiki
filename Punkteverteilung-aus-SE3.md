@@ -34,7 +34,7 @@
 * 2 - Unit-Tests für Model und Controller nach F.I.R.S.T. Prinzip vorhanden
 * 3 - Integrationstests für Hauptkomponenten vorhanden
 
-> Stand: 
+> Stand: fertig
 
 ## CI/CD
 
@@ -52,7 +52,7 @@
 * 4 - CRUD-Operationen für (No)SQL-DB implementiert & genutzt
 * 6 - DB-Operationen in Tests aufgenommen, Bereitstellung von Demo-Daten
 
-> Stand: 
+> Stand: ?
 
 ## Schnittstellen (Wahlpflicht)
 
@@ -61,7 +61,7 @@
 * 4 - CRUD-Operationen über externer Schnittstelle bereitgestellt. Bei REST: Korrekte Nutzung der HTTP-Verben und Status-Codes.
 * 6 - Dokumentation der Schnittstelle: Doku der Operationen, warum welche Schnittstellenart (synchron/asynchron) eingesetzt?
 
-> Stand: Dokumentation der Schnittstelle?
+> Stand: fertig
 
 ## UI (Wahlpflicht)
 
