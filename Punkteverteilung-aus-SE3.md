@@ -7,7 +7,7 @@
 * 2 - Arbeit mit Milestones/Labels
 * 3 - Unterteilung der Anforderung (z.B. fachliche/technische Anforderungen), Verknüpfung der Anforderungen untereinander, Verlinkung mit git-Commits
 
-> Stand:
+> Stand: Verknüpfung der Anforderungen untereinander?
 
 ## Softwarearchitektur & Clean Code
 
@@ -16,7 +16,7 @@
 * 2 - SE2-Themen angewandt: SOLID-Prinzipien angewandt und dokumentiert. Interfaces und Factories sinnvoll eingesetzt.
 * 3 - Dokumentation des Codes und Architektur: Dokumentiert wie Komponenten miteinander kommunizieren. Dokumentation der architektonischen Entscheidungen mit Hilfe von ADR (_Architecture Decision Records_, mind. drei). Code-Dokumentationsprinzipen beschrieben und angewandt (nicht erlaubt: Begründung "der Code ist selbsterklärend")
 
-> Stand: 
+> Stand: Klassendiagramm? SOLID-Prinzipien dokumentiert? 
 
 ## git
 
@@ -25,7 +25,7 @@
 * 2 - Tags & Changelog vorhanden und gepflegt. Readme vorhanden.
 * 3 - git-Vorgehen inkl. branching dokumentiert und angewandt
 
-> Stand: 
+> Stand: fertig
 
 ## Build management & Testing
 
@@ -43,7 +43,7 @@
 * 2 - Build-Lifecycle in .gitlab-ci.yml abgebildet
 * 3 - .gitlab-ci.yml so angepasst, dass manche Steps nur bei Bedarf ausgeführt werden. Inkl. Dokumentation mit Begründung.
 
-> Stand: 
+> Stand: .gitlab-ci.yml Dokumentation vervollständigen
 
 ## Persistenz (Wahlpflicht) - machen wir zum teil nicht
 
@@ -61,7 +61,7 @@
 * 4 - CRUD-Operationen über externer Schnittstelle bereitgestellt. Bei REST: Korrekte Nutzung der HTTP-Verben und Status-Codes.
 * 6 - Dokumentation der Schnittstelle: Doku der Operationen, warum welche Schnittstellenart (synchron/asynchron) eingesetzt?
 
-> Stand: 
+> Stand: Dokumentation der Schnittstelle?
 
 ## UI (Wahlpflicht)
 
@@ -70,7 +70,7 @@
 * 4 - GUI austauschbar gehalten: keine Logik im GUI-Code
 * 6 - (Potentiell) langlaufende Abfragen asynchron. Eine GUI-Operation (z.B. Speichern) ist ausreichend.
 
-> Stand: 
+> Stand: fertig
 
 ## Abschlusspräsentation/Endabgabe
 
@@ -79,4 +79,4 @@
 * 2 - Projektgruppe hat vollständig an Rückfragen-Termin teilgenommen
 * 3 - Projektdokumentation vorhanden. Beschreibung, was das Projekt macht, wie es gestartet wird, was die Hauptarchitektur-Entscheidungen und -Prinzipen waren, wie diese umgesetzt wurden, known issues, Reflexion was man anders machen würde. Refelexion jedes Projektmitglieds: Was habe ich gelernt? Wo habe ich noch Lücken? Bei diesen Themen bin ich über meinen Schatten gesprungen.
 
-> Stand: 
+> Stand: Projektdoku, Reflexion jedes Projektmitglieds
