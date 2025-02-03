@@ -1,4 +1,4 @@
-### 📑 Dokumentationen
+📑 Dokumentationen
 
 - [Anforderungen](./Anforderungen)
 - [Architektur- und Designentscheidungen (ADRs)](./Doku%20ADRs)
@@ -10,14 +10,14 @@
 
 ---
 
-### 📂 Projektstruktur
+📂 Projektstruktur
 - [Backend-Struktur](./Projekt%20Struktur/Backend%20Struktur)
 - [Frontend-Struktur](./Projekt%20Struktur/Frontend%20Struktur)
 - [Überblick](./Projekt%20Struktur/%C3%9Cberblick)
 
 ---
 
-### 📋 Weitere Abschnitte
+📋 Weitere Abschnitte
 - [Projektbeschreibung](./Projektbeschreibung)
 - [Punkteverteilung aus SE3](./Punkteverteilung%20aus%20SE3)
 - [Termine](./Termine)
@@ -25,6 +25,6 @@
 
 ---
 
-### 🔗 Weitere Links
+🔗 Weitere Links
 - [Alle Seiten anzeigen](./pages)
 
