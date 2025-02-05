@@ -2,6 +2,7 @@
 title: Aktuelle Anforderungen
 ---
 
+
 # Anforderungen an die Web-Anwendung
 
 Die Anforderungen sind jeweils von oben (wichtig) nach unten (unwichtig) sortiert.
@@ -91,3 +92,13 @@ Die Anforderungen sind jeweils von oben (wichtig) nach unten (unwichtig) sortier
 6. **Statistiken**
    - Anzahl Aufrufe
    - Uhrzeiten
+---
+
+### Verknüpfung der Anforderungen untereinander:
+- QR-Codes scannen abhängig vom Kamerazugriff und der Datenbank.
+- Nutzung ohne Account abhängig von IndexedDB zur Speicherung gescannter QR-Codes.
+- Overlay für gefundene Codes abhängig von gescannten QR-Codes in der Datenbank.
+- Belohnungen freischalten abhängig von gescannten QR-Codes und IndexedDB.
+- Karte der Veranstaltung abhängig von QR-Codes und Datenbank.
+- Event-Übersicht abhängig von der Datenbank.
+- Datenbank für QR-Codes abhängig von Speicherung und Validierung der QR-Codes.
