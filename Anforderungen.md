@@ -5,74 +5,80 @@ Die Anforderungen sind jeweils von oben (wichtig) nach unten (unwichtig) sortier
 - `Priorität 2`: Sind wichtig (sonst ist die Anwendung nicht vollständig nutzbar)
 - `Priorität 3`: Zusätzliche Features (machen die Anwendung Benutzerfreundlicher)
 - `Priorität 4`: Unwichtige Features (sind nicht notwendig aber machen die Anwendung noch besser)
+- `Priorität 5`: Nicht umsetzbar (sind zeitlich zu aufwending, also vielleicht in der Zukunft umsetzbar)
+
+# Aktualisierte Anforderungen
 
 ## Funktionale Anforderungen
 
 ### `Priorität 1`:
 1. **Möglichkeit um QR-Codes scannen**
-2. **Nutzung für User ohne Account möglich (evtl. Name angeben)**
-3. **Screen um anzuzeigen, dass alle Codes/Bilder gefunden wurden**
+2. **Nutzung für User ohne Account möglich**
+3. **Overlay um anzuzeigen, dass alle Codes gefunden wurden**
 ---
 ### `Priorität 2`:
-4. **Belohnungen freischalten**
-5. **Landing Page (zur Erklärung der App)**
+4. **Belohnungen freischalten und einsehbar**
+5. **Tutorial Overlay (zur Erklärung der App)**
 6. **Karte der Veranstaltung**
    - Übersicht über noch verfügbare Codes
    - Hinweise wo die QR-Codes sind
-7. **Veranstaltungen erstellen** (für Veranstalter mit Account)
+---
+
+### `Priorität 3`:
+7. **Event-Übersicht (weitere Events und zukünftige Events)**
+---
+
+### `Priorität 5`:
+8. **Veranstaltungen erstellen** (für Veranstalter mit Account)
    - Titel + Beschreibung
    - Anzahl QR-Codes
    - Aussehen der QR-Codes
-
-
-### `Priorität 3`:
----
-8. **QR-Codes gestalten und drucken können**
+9. **QR-Codes gestalten und drucken können**
    - evtl. Dokumenterstellung für den Druck
-9. **Vorschau der QR-Codes**
-10. **Statistiken für Veranstalter**
+10. **Vorschau der QR-Codes**
+11. **Statistiken für Veranstalter**
    - Welcher QR-Code wie oft gescannt wurde?
    - In welchem Zeitraum wie oft?
-11. **Statistiken für User**
+12. **Statistiken für User**
     - Rang (z.B. Wievielter Nutzer, der den Code scannt)
-
-### `Priorität 4`:
 ---
-12. **Event-Übersicht (weitere Events bzw. Events in der Umgebung)**
-
 
 ## Nicht-funktionale Anforderungen
 
 ### `Priorität 2`:
-1. **Nur validierte Veranstalter können QR-Codes erstellen oder Veranstaltungen starten**
-2. **Account erstellen (nur für Veranstalter) → Accountsystem**
+1. **Nutzer können keine Veranstaltungen starten**
+2. **English/Deutsch Auswahl**
+
 ---
 ### `Priorität 3`:
 3. **Dark/Light Mode** 
 ---
-### `Priorität 4`:
+
+### `Priorität 5`:
 4. **App-Version zusätzlich zur Webanwendung verfügbar**
 5. **Werbung/Paywall**
+6. **Nur validierte Veranstalter können QR-Codes erstellen oder Veranstaltungen starten**
+7. **Account erstellen (nur für Veranstalter) → Accountsystem**
 
 ## Technische Anforderungen
 
 ### `Priorität 1`:
 1. **Datenbank**
-   - Speicherung von QR-Codes/Bildern
-   - Validierung der Codes/Bilder (Echtheit und Zuordnung zu unseren Veranstaltungen)
-   - Welche QR-Codes wurden bereits gescannt?
+   - Speicherung von QR-Codes (bzw. der Hashvalues)
+   - Validierung der QR-Codes (Echtheit und Zuordnung zu unseren Veranstaltungen)
 2. **REST API**
    - Daten von Frontend ans Backend schicken
    - Frontend empfängt Daten (z.B. Codes, Statistiken)
-   
 ---
+
 ### `Priorität 2`:
 3. **Kamerazugriff darf nicht ausgenutzt werden können**
-4. **Cookies/Localstorage/Sessionstorage für Nutzerdatenverwaltung**
-5. **Erstellung verschiedener Events durch Veranstalter**
-
+4. **Indexeddb für Nutzerdatenverwaltung**
+   - Welche QR-Codes wurden bereits gescannt?
 ---
-### `Priorität 3`:
+
+### `Priorität 5`:
+5. **Erstellung verschiedener Events durch Veranstalter**
 6. **Statistiken**
    - Anzahl Aufrufe
    - Uhrzeiten
