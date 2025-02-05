@@ -7,7 +7,7 @@
 * 2 - Arbeit mit Milestones/Labels
 * 3 - Unterteilung der Anforderung (z.B. fachliche/technische Anforderungen), Verknüpfung der Anforderungen untereinander, Verlinkung mit git-Commits
 
-> Stand: Verknüpfung der Anforderungen untereinander?
+> Stand: Fertig
 
 ## Softwarearchitektur & Clean Code
 
