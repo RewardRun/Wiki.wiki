@@ -1,3 +1,6 @@
+---
+title: Aktuelle Anforderungen
+---
 # Anforderungen an die Web-Anwendung
 
 Die Anforderungen sind jeweils von oben (wichtig) nach unten (unwichtig) sortiert.
@@ -8,6 +11,11 @@ Die Anforderungen sind jeweils von oben (wichtig) nach unten (unwichtig) sortier
 - `Priorität 5`: Nicht umsetzbar (sind zeitlich zu aufwending, also vielleicht in der Zukunft umsetzbar)
 
 # Aktualisierte Anforderungen
+### Was hat sich geändert?
+- Wir beschränken uns nur auf QR-Codes (anstatt Bilder)
+- Wir bauen keinen Veranstalter-Bereich ein (zu aufwendig in der Zeit und nicht unbedingt notwendig für die MediaNight)
+- Wir werten die Statistiken erstmal manuell aus (ohne Veranstalter Ansicht sind Statistiken nicht unbedingt notwendig)
+- Wir benutzen im Frontend IndexedDB um gescannte QR-Codes lokal zu speichern anstatt das im Backend zu machen, weil aktuell alles ohne Nutzerkennung funktioniert
 
 ## Funktionale Anforderungen
 
