@@ -2,8 +2,12 @@
 
 ## Nils | nf056
 Was habe ich gelernt? 
+- Ich habe Next.js gelernt
+- responsive Designs
 
 Wo habe ich noch Lücken? 
+- Next.js könnte ich noch etwas mehhr vertiefen
+- Pathing im Frontend
 
 Bei diesen Themen bin ich über meinen Schatten gesprungen.
 
