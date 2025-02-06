@@ -2,8 +2,9 @@
 
 ## Nils | nf056
 Was habe ich gelernt? 
-- Ich habe Next.js gelernt
+- Next.js
 - responsive Designs
+- responsive Languages
 
 Wo habe ich noch Lücken? 
 - Next.js könnte ich noch etwas mehhr vertiefen
