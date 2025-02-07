@@ -8,13 +8,13 @@ Diese Seite beschreibt, wie eine Demo für das RewardRun-System eingerichtet wer
 
 ### Automatische Erstellung per cURL
 
-Um das MediaNight-Event automatisch zu erstellen, kann folgender cURL-Befehl genutzt werden:
+Um das MediaNight-Event automatisch zu erstellen, kann folgender cURL-Befehl genutzt werden (auch zu finden als demo-curl im Repository):
 
 ```bash
-curl -X 'POST' \
-  'http://localhost:8080/api/v1/events' \
-  -H 'accept: application/json' \
-  -H 'Content-Type: application/json' \
+curl -X 'POST'
+  'http://localhost:8080/api/v1/events'
+  -H 'accept: application/json'
+  -H 'Content-Type: application/json'
   -d '{
   "eventDtoReq": {
     "name": "MediaNight",
