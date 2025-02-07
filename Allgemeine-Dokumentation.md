@@ -14,4 +14,3 @@ Das Projekt wird mit **Next.js** für das Frontend und **Springboot** für das B
 - Ein verbessertes **Rollensystem** könnte eingeführt werden, um verschiedene Benutzergruppen zu differenzieren und ihnen entsprechende Rechte zuzuweisen.  
 - Eine interaktive, dynamische Karte würde den Nutzern eine bessere Orientierung auf dem Eventgelände bieten.  
 - Die Event-Erstellung könnte benutzerfreundlicher gestaltet werden, um auch weniger technikaffinen Veranstaltern die Erstellung von Events zu ermöglichen.  
-- Ein schnelleres Umsetzen der genannten Features könnte das Projekt weiter voranbringen und die Benutzererfahrung verbessern.
