@@ -39,7 +39,15 @@ Bei diesen Themen bin ich über meinen Schatten gesprungen.
 
 ## Jan | js485
 Was habe ich gelernt? 
+- Server Konfiguration
+- Nginx Reverse-Proxy Konfiguration (mit certificates und ssl)
+- Verschiedene Libraries (i18n, dexie, html5-qrcode, tailwind, eslint)
+- Kleinere Frontend Dinge (Provider, Custom Fonts)
+- docker-compose
 
 Wo habe ich noch Lücken? 
+- Umgang mit Docker, Releases und docker-compose v.a. in Pipelines
 
 Bei diesen Themen bin ich über meinen Schatten gesprungen.
+- MediaNight Organisation, Präsentation
+- Server, Reverse-Proxy
