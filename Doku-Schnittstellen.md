@@ -47,7 +47,3 @@ Die folgenden Endpoints sind **hidden** und daher nicht in der Swagger-Dokumenta
 #### Erreichbarkeit der Hidden Endpoints
 
 Obwohl diese Endpoints **nicht sichtbar** sind (nicht in Swagger UI oder in der öffentlichen API-Dokumentation), können sie **über die direkte URL aufgerufen** werden, wenn man die entsprechende Anfrage mit den richtigen Parametern stellt.
-
-- **Zugangskontrolle**: Um diese Endpoints zu nutzen, ist in der Regel eine gültige Authentifizierung erforderlich, wenn sie in einer geschützten Umgebung laufen. Sie sollten nur von autorisierten Benutzern oder internen Systemen genutzt werden.
-  
-- **Verwendungszweck**: Diese Endpoints sind für interne oder Entwicklertests gedacht und nicht für die allgemeine Nutzung durch Endbenutzer vorgesehen.
