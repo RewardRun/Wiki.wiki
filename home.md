@@ -16,6 +16,7 @@
 
 ### 📂 Projektstruktur
 - [Backend-Struktur](./Projekt%20Struktur/Backend%20Struktur)
+- [Backend-Diagramme](./Projekt%20Struktur/Backend%20Diagramme)
 - [Frontend-Struktur](./Projekt%20Struktur/Frontend%20Struktur)
 - [Überblick](./Projekt%20Struktur/%C3%9Cberblick)
 
