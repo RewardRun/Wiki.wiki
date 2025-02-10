@@ -6,6 +6,7 @@ title: Backend Diagramme
 
 
 
+
 ## Backend:
 Entity-Relation-Diagram:
 
@@ -13,4 +14,4 @@ Entity-Relation-Diagram:
 
 UML-Class-Diagram:
 
-![UML-Class-Diagram.drawio](![rewardrun_backend.drawio](uploads/9370b2048377ba450529c7f023ea3ebd/rewardrun_backend.drawio.png))
+![UML-Class-Diagram.drawio](uploads/9370b2048377ba450529c7f023ea3ebd/rewardrun_backend.drawio.png)
