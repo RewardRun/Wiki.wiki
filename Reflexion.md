@@ -31,10 +31,15 @@ Bei diesen Themen bin ich über meinen Schatten gesprungen.
 
 ## Felix | fr078
 Was habe ich gelernt? 
+- Server Konfiguration / Administration
+- Umgang mit Docker Networks
+- Automatisierung von HTTPS Zertifikaten mit Lets Encrypt
 
 Wo habe ich noch Lücken? 
+- In Teilen des Programmierens bezüglich Java Spring boot und Typescript
 
 Bei diesen Themen bin ich über meinen Schatten gesprungen.
+- Feststellen, wann eine vermeintliche Lösung durch eine bessere erestzt werden kann (HTTPS über NGINX Reverse Proxy statt Tomcat aus Spring Boot)
 
 
 ## Jan | js485
