@@ -1,3 +1,4 @@
+```
 src
 ├── main
 │   ├── java
@@ -28,3 +29,4 @@ src
     │               ├── Utility          # Unit-Tests für die Utility-Klassen
     └── resources
         └── test-application.properties  # Konfiguration für Tests
+```
