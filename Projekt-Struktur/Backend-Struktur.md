@@ -15,7 +15,7 @@ src
 │   │           └── RewardRunBackendApplication  # Hauptklasse zum Starten der Spring Boot Anwendung
 │   └── resources
 │       └── application.properties      # Konfigurationsdateien für Spring Boot
-└── test
+└── test # sowohl positiv als auch negative Tests
     ├── java
     │   └── de
     │       └── rewardrun_backend
