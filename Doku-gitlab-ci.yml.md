@@ -3,6 +3,7 @@ title: Doku gitlab ci.yml
 ---
 
 
+
 # Dokumentation zur GitLab CI/CD Pipeline (`.gitlab-ci.yml`)
 
 Diese Dokumentation beschreibt die GitLab CI/CD Pipeline für das Projekt, wie sie in der `.gitlab-ci.yml` definiert ist. Die Pipeline umfasst die Stufen `build`, `test` und `release` und verwendet Gradle für das Build- und Testmanagement.
@@ -106,7 +107,7 @@ release-backend:
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"'
     - when: manual
-
+```
 #### Release des Frontend-Containers
 
 - **Zweck**: Baut und veröffentlicht das Frontend-Docker-Image.
@@ -118,6 +119,7 @@ release-backend:
   - Wird nur ausgeführt, wenn der Branch `main` ist.
   - Der Job muss manuell ausgelöst werden.
 
+```yaml
 release-frontend:
   stage: release
   image:
