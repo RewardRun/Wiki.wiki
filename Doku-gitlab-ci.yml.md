@@ -1,7 +1,7 @@
 ---
 title: Doku gitlab ci.yml
 ---
-Dokumentation zur GitLab CI/CD Pipeline (`.gitlab-ci.yml`)
+# Dokumentation zur GitLab CI/CD Pipeline (`.gitlab-ci.yml`)
 
 Diese Dokumentation beschreibt die GitLab CI/CD Pipeline für das Projekt, wie sie in der `.gitlab-ci.yml` definiert ist. Die Pipeline umfasst die Stufen `build`, `test` und `release` und verwendet Gradle für das Build- und Testmanagement.
 
@@ -17,8 +17,11 @@ Diese Dokumentation beschreibt die GitLab CI/CD Pipeline für das Projekt, wie s
      - [Integrationstests](#integrationstests)
      - [Unit-Tests](#unit-tests)
    - [Release](#release)
+     - [Release des Backend-Containers](#release-des-backend-containers)
+     - [Release des Frontend-Containers](#release-des-frontend-containers)
 4. [Bedingte Ausführungen](#bedingte-ausführungen)
 5. [Zusammenfassung](#zusammenfassung)
+
 
 ## Pipeline-Übersicht
 
@@ -74,7 +77,7 @@ Die Pipeline führt sowohl Unit- als auch Integrationstests aus. Dies wird durch
 
 ### Release
 
-Es gibt zwei Aufgaben für die Veröffentlichung:
+Es gibt zwei Aufgaben für die Veröffentlichung: eine für das Backend und eine für das Frontend.
 
 #### Release des Backend-Containers
 
@@ -101,3 +104,37 @@ release-backend:
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"'
     - when: manual
+
+#### Release des Frontend-Containers
+
+- **Zweck**: Baut und veröffentlicht das Frontend-Docker-Image.
+- **Image**: `gcr.io/kaniko-project/executor:v1.23.2-debug`
+- **Aktionen**:
+  - Verwendung von Kaniko, um das Frontend-Docker-Image zu bauen und zu veröffentlichen.
+  - Das Image wird mit dem Tag `frontend` versehen.
+- **Bedingungen**:
+  - Wird nur ausgeführt, wenn der Branch `main` ist.
+  - Der Job muss manuell ausgelöst werden.
+
+```yaml
+release-frontend:
+  stage: release
+  image:
+    name: gcr.io/kaniko-project/executor:v1.23.2-debug
+    entrypoint: [""]
+  script:
+    - /kaniko/executor
+      --context "${CI_PROJECT_DIR}/frontend"
+      --dockerfile "${CI_PROJECT_DIR}/frontend/Dockerfile"
+      --destination "${CI_REGISTRY_IMAGE}:frontend"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+    - when: manual
+
+## Bedingte Ausführungen
+
+Die Jobs für das Erstellen und Veröffentlichen der Docker-Images (Backend und Frontend) werden nur ausgeführt, wenn der Branch `main` ist und müssen manuell ausgelöst werden.
+
+## Zusammenfassung
+
+Diese GitLab CI/CD Pipeline automatisiert den Build, das Testen und die Veröffentlichung von Backend- und Frontend-Docker-Images. Die Pipeline verwendet Gradle für das Build- und Testmanagement und Kaniko für das Erstellen und Veröffentlichen der Docker-Images.
