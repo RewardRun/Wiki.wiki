@@ -10,6 +10,7 @@
 - [Git-Vorgehen](./Doku%20Git%20Vorgehen)
 - [Schnittstellen](./Doku%20Schnittstellen)
 - [SOLID-Prinzipien](./Doku%20SOLID%20Prinzip)
+- [gitlab-ci.yml Dokumentation](./Doku-gitlab-ci.yml)
 - [Allgemeine Dokumentation](./Allgemeine%20Dokumentation)
 
 ---
