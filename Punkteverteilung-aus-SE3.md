@@ -7,7 +7,7 @@
 * 2 - Arbeit mit Milestones/Labels
 * 3 - Unterteilung der Anforderung (z.B. fachliche/technische Anforderungen), Verknüpfung der Anforderungen untereinander, Verlinkung mit git-Commits
 
-> Stand: Fertig
+> Stand: Fertig 🥳
 
 ## Softwarearchitektur & Clean Code
 
@@ -16,7 +16,7 @@
 * 2 - SE2-Themen angewandt: SOLID-Prinzipien angewandt und dokumentiert. Interfaces und Factories sinnvoll eingesetzt.
 * 3 - Dokumentation des Codes und Architektur: Dokumentiert wie Komponenten miteinander kommunizieren. Dokumentation der architektonischen Entscheidungen mit Hilfe von ADR (_Architecture Decision Records_, mind. drei). Code-Dokumentationsprinzipen beschrieben und angewandt (nicht erlaubt: Begründung "der Code ist selbsterklärend")
 
-> Stand: Klassendiagramm?
+> Stand: Fertig 🥳
 
 ## git
 
@@ -25,7 +25,7 @@
 * 2 - Tags & Changelog vorhanden und gepflegt. Readme vorhanden.
 * 3 - git-Vorgehen inkl. branching dokumentiert und angewandt
 
-> Stand: fertig
+> Stand: Fertig 🥳
 
 ## Build management & Testing
 
@@ -34,7 +34,7 @@
 * 2 - Unit-Tests für Model und Controller nach F.I.R.S.T. Prinzip vorhanden
 * 3 - Integrationstests für Hauptkomponenten vorhanden
 
-> Stand: fertig
+> Stand: Fertig 🥳
 
 ## CI/CD
 
@@ -52,8 +52,6 @@
 * 4 - CRUD-Operationen für (No)SQL-DB implementiert & genutzt
 * 6 - DB-Operationen in Tests aufgenommen, Bereitstellung von Demo-Daten
 
-> Stand: ?
-
 ## Schnittstellen (Wahlpflicht)
 
 * 0 - keine externe Schnittstellen vorhanden
@@ -61,7 +59,7 @@
 * 4 - CRUD-Operationen über externer Schnittstelle bereitgestellt. Bei REST: Korrekte Nutzung der HTTP-Verben und Status-Codes.
 * 6 - Dokumentation der Schnittstelle: Doku der Operationen, warum welche Schnittstellenart (synchron/asynchron) eingesetzt?
 
-> Stand: fertig
+> Stand: Fertig 🥳
 
 ## UI (Wahlpflicht)
 
@@ -70,7 +68,7 @@
 * 4 - GUI austauschbar gehalten: keine Logik im GUI-Code
 * 6 - (Potentiell) langlaufende Abfragen asynchron. Eine GUI-Operation (z.B. Speichern) ist ausreichend.
 
-> Stand: fertig
+> Stand: Fertig 🥳
 
 ## Abschlusspräsentation/Endabgabe
 
@@ -79,4 +77,4 @@
 * 2 - Projektgruppe hat vollständig an Rückfragen-Termin teilgenommen
 * 3 - Projektdokumentation vorhanden. Beschreibung, was das Projekt macht, wie es gestartet wird, was die Hauptarchitektur-Entscheidungen und -Prinzipen waren, wie diese umgesetzt wurden, known issues, Reflexion was man anders machen würde. Refelexion jedes Projektmitglieds: Was habe ich gelernt? Wo habe ich noch Lücken? Bei diesen Themen bin ich über meinen Schatten gesprungen.
 
-> Stand: Projektdoku, Reflexion jedes Projektmitglieds
+> Stand: Fertig 🥳
