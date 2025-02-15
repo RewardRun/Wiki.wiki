@@ -43,7 +43,7 @@
 * 2 - Build-Lifecycle in .gitlab-ci.yml abgebildet
 * 3 - .gitlab-ci.yml so angepasst, dass manche Steps nur bei Bedarf ausgeführt werden. Inkl. Dokumentation mit Begründung.
 
-> Stand: .gitlab-ci.yml Dokumentation vervollständigen
+> Stand: Fertig 🥳
 
 ## Persistenz (Wahlpflicht) - machen wir zum teil nicht
 
