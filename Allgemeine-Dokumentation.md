@@ -8,7 +8,7 @@ Das Projekt wird mit **Next.js** für das Frontend und **Springboot** für das B
 * **Schichtbasierte Architektur**, da sie eine gute Balance zwischen Verständlichkeit, Wartbarkeit und Entwicklungsaufwand bietet. Es passt gut zu unserem Technologie-Stack mit Nextjs, Tailwind CSS, Spring Boot und MongoDB.
 * Das Backend wurde klassisch nachdem Spring-Boot prinzip umgestzt, Controller, Model, Repository und Service.
 * Das Frontend wurde in die jeweiligen Seiten unterteilt und diese wiederum in die verwendeten Components unterteilt. Gleichzeitig wurde noch ein Components Ordner angelegt, der alle Components enthält, welche auf mehreren Seiten sichtbar sind.
-* siehe [[ADRs]]
+* siehe [[Doku ADRs|Doku-ADRs]]
 
 # Welche known issues gibt es?
 - Es gibt noch kein Rollensystem.  
