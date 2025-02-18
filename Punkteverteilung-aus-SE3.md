@@ -52,6 +52,7 @@
 * 4 - CRUD-Operationen für (No)SQL-DB implementiert & genutzt
 * 6 - DB-Operationen in Tests aufgenommen, Bereitstellung von Demo-Daten
 
+> Stand: 4 Punkte
 ## Schnittstellen (Wahlpflicht)
 
 * 0 - keine externe Schnittstellen vorhanden
