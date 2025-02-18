@@ -36,7 +36,7 @@ Dies ermöglicht es den Klassen, nur die Methoden zu implementieren, die sie tat
 ## Definition: 
 **Abstraktionen** (_Interfaces_) sollten nicht von Details (konkreten Implementierungen) abhängen. Details sollten von Abstraktionen abhängen
 ## Anwendung im Projekt:
-- **Service-Klassen** (z.B. _EventServiceImpl.java_) hängen von **Interfaces **(z.B. _IEventService.java_) ab, nicht von konkreten Implementierungen.
+- **Service-Klassen** (z.B. _EventServiceImpl.java_) hängen von **Interfaces** (z.B. _IEventService.java_) ab, nicht von konkreten Implementierungen.
 - **Dependency Injection** wird verwendet, um Abhängigkeiten zur Laufzeit bereitzustellen, was die      Flexibilität und Testbarkeit des Codes erhöht. 
 Die Injections wurden jeweils mit den Annotations aus der SpringBoot Bibliothek realisiert 
 (z.B. _@Autowired_, _@Mock_ oder _@InjectMocks_)
