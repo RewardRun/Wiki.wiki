@@ -14,10 +14,11 @@
 ---
 
 📂 Projektstruktur
-- [Backend-Struktur](./Projekt%20Struktur/Backend%20Struktur)
-- [Frontend-Struktur](./Projekt%20Struktur/Frontend%20Struktur)
-- [Backend-Diagramme](./Projekt%20Struktur/Backend%20Diagramme)
-- [Überblick](./Projekt%20Struktur/%C3%9Cberblick)
+- [Backend-Struktur](./Backend%20Struktur)
+- [Frontend-Struktur](./Frontend%20Struktur)
+- [Backend-Diagramme](./Backend%20Diagramme)
+- [Server-Struktur](./Server%20Struktur)
+- [Überblick](./%C3%9Cberblick)
 
 ---
 
