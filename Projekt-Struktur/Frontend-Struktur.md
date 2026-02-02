@@ -1,28 +1,52 @@
 ## Frontend:
 ```
-public                          # Ressourcen, die direkt vom Webserver bereitgestellt werden und über die URL zugänglich sind.
-src  
+public                          # Ressourcen, die direkt vom Webserver bereitgestellt werden und über die URL zugänglich sind
+src
 ├── app                         # Next.js App Router
-│   └── [lang]                  # dynamischer Pfad für die Sprache (z.B. /de/ oder /en/)
-│       ├── [eventName]         # dynamischer Pfad für das Event (z.B. /medianight/)
-│       │   ├── rewards         # page.tsx für den Screen mit den Belohnungen 
-│       │   │   └── components  # UI-Komponenten für den Reward-Bereich
-│       │   ├── scanner         # page.tsx für den Screen mit dem QR-Code Scanner
-│       │   │   └── components  # UI-Komponenten für den Scanner
-│       │   └── map             # page.tsx für den Screen mit der Karte   
-│       │       └── components  # UI-Komponenten für die Karte
-│       └── home                # Startseite der Anwendung
-│           └── components      # UI-Komponenten für die Home-Seite
-├── assets                      # Statische Assets wie Bilder, Schriftarten und Styles, die nicht über die URL zugänglich sind  
-│   └── fonts                   # Enthält Schriftarten für die Anwendung
-├── components                  # Wiederverwendbare UI-Komponenten, die wiederum aus Komponenten aus ui bestehen
-│   └── ui                      # UI-spezifische Komponenten (Buttons, Formulare usw.)
-├── services                    # Externe Dienste und APIs  
-│   ├── api                     # API-Dienstinteraktionen und -konfigurationen  
-│   ├── indexeddb               # Wrapper für IndexedDB zur Speicherung von Daten im Browser
-│   ├── providers               # Kontexte, für die Verwaltung von Zuständen und die Bereitstellung von Funktionen (z.B. Color theme)
-│   └── i18n                    # Internationalisierungs- und Lokalisierungsdienste  
-│       └── dictionaries        # JSON-Dateien mit Sprachübersetzungen
-├── types                       # Typendefinitionen für TypeScript, um die Anwendung typsicher zu machen
-└── utils                       # Hilfsfunktionen und Utilities
+│   ├── [lang]                  # dynamischer Sprachpfad (z.B. /de, /en)
+│   │   ├── [eventName]         # dynamischer Eventname (z.B. /medianight)
+│   │   │   └── [eventIdentifier] # eindeutige Event-ID
+│   │   │       ├── map         # Kartenansicht
+│   │   │       │   ├── (components) # UI-Komponenten für die Karte
+│   │   │       ├── rewards     # Belohnungs-/Reward-Screen
+│   │   │       │   ├── (components)
+│   │   │       ├── scanner     # QR-Code Scanner
+│   │   │       │   ├── (components)
+│   │   │
+│   │   ├── administration     # Admin-Bereich
+│   │   │   ├── (components)   # Admin UI-Komponenten
+│   │   │   ├── [eventName]    # Admin-Ansicht pro Event
+│   │   │
+│   │   ├── forgot-password    # Zukünftiges Passwort vergessen
+│   │   │   ├── (components)
+│   │   │
+│   │   ├── home               # Startseite
+│   │   │   ├── (components)
+│   │   │
+│   │   ├── login              # Zukünftiges Login-Seite
+│   │   │   ├── (components)
+│   │   │
+│   │   ├── register           # Zukünftiges Registrierung
+│   │   │   ├── (components)
+│   │   │
+│   │   ├── globals.css        # globale Styles
+│   │   ├── layout.tsx         # Root-Layout pro Sprache
+│   │   └── page.tsx           # Root-Page pro Sprache
+│
+├── assets                      # Nicht öffentlich zugängliche statische Assets 
+│   └── fonts                   # Schriftarten
+│
+├── components                  # Wiederverwendbare UI-Komponenten
+│   └── ui                      # Design-System Komponenten (Buttons, Inputs, etc.)
+│
+├── services                    # Externe Dienste & Logik
+│   ├── api                     # API-Calls & Konfiguration
+│   ├── indexeddb               # IndexedDB Wrapper
+│   ├── providers               # React Context Provider (Theme, Auth, etc.)
+│   └── i18n                    # Internationalisierung
+│       └── dictionaries        # Sprachdateien (JSON)
+│
+├── styles                      # Tailwind-Class-Variablen
+├── types                       # TypeScript Typdefinitionen
+└── utils                       # Hilfsfunktionen
 ```
