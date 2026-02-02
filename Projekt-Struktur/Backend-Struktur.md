@@ -5,6 +5,8 @@ src
 │   │   └── de
 │   │       └── rewardrun_backend        # Hauptpaket für das Backend
 │   │           ├── Controller          # Enthält die REST API Controller
+│   │           |   ├── Open             # Enthält offene Rest-Endpoints 
+│   │           |   ├── Organizer        # Enthält Event-Veranstalter Rest-Endpoints zum Erstellen und Bearbeiten
 │   │           ├── Exception           # Enthält Fehler- und Ausnahmebehandlungen
 │   │           ├── Model               # Enthält die Datenmodelle
 │   │           │   ├── Dto              # Data Transfer Objects für den Datenaustausch
@@ -21,13 +23,14 @@ src
     │   └── de
     │       └── rewardrun_backend
     │           ├── IntegrationTests    # Enthält Integrationstests
-    │           │   ├── Controller       # Integrationstests für die Controller
-    │           │   ├── Service          # Integrationstests für die Services
+    │           │   ├── Negative         # Integrationstests für die Controller
+    │           │   ├── Positive         # Integrationstests für die Services
     │           └── UnitTests           # Enthält Unit-Tests
-    │               ├── Controller       # Unit-Tests für die Controller
+    │               ├── WebLayerTests    # Unit-Tests für die Open/Organizer-Controller
     │               ├── Mapper           # Unit-Tests für die Mapper-Klassen
     │               ├── Service          # Unit-Tests für die Services
     │               ├── Utility          # Unit-Tests für die Utility-Klassen
+    │               ├── Config           # Unit-Tests für die Configuration
     └── resources
         └── test-application.properties  # Konfiguration für Tests
 ```
