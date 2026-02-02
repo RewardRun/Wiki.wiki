@@ -17,16 +17,16 @@ src
 │   │   │   ├── (components)   # Admin UI-Komponenten
 │   │   │   ├── [eventName]    # Admin-Ansicht pro Event
 │   │   │
-│   │   ├── forgot-password    # Zukünftiges Passwort vergessen
+│   │   ├── forgot-password    # Zukünftige PasswortVergessen-Seite
 │   │   │   ├── (components)
 │   │   │
 │   │   ├── home               # Startseite
 │   │   │   ├── (components)
 │   │   │
-│   │   ├── login              # Zukünftiges Login-Seite
+│   │   ├── login              # Zukünftige Login-Seite
 │   │   │   ├── (components)
 │   │   │
-│   │   ├── register           # Zukünftiges Registrierung
+│   │   ├── register           # Zukünftige Registrierung-Seite
 │   │   │   ├── (components)
 │   │   │
 │   │   ├── globals.css        # globale Styles
