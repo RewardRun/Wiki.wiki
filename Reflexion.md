@@ -2,15 +2,12 @@
 
 ## Nils | nf056
 Was habe ich gelernt? 
-- Next.js
-- responsive Designs
-- responsive Languages
+- Next.js wissen vertieft
+- Middlewares and Providers
+- Tailwind Variables
 
 Wo habe ich noch Lücken? 
-- Next.js könnte ich noch etwas mehhr vertiefen
-- Pathing im Frontend
-
-Bei diesen Themen bin ich über meinen Schatten gesprungen.
+- Next.js könnte ich noch etwas profesioneller lernen
 
 
 ## Niklas | nk150
