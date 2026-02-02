@@ -198,3 +198,137 @@ Wir müssen uns entscheiden, ob wir Next.js oder reines React für unser neues W
 - Das Team wird sich mit den zusätzlichen Konzepten von Next.js (z. B. SSR, SSG, ISR) vertraut machen müssen.
 - Die Entwicklung von SEO-freundlichen und performanten Anwendungen wird durch die Funktionen von Next.js erleichtert.
 - Der initiale Overhead wird durch langfristige Wartbarkeit und Skalierbarkeit ausgeglichen.
+
+# Architektur-Entscheidungsprotokolle (ADR)
+
+# 5. Architektur-Entscheidungsprotokoll (ADR):  Entscheidung zwischen Keycloak und Self-Hosted Authentifizierungslösung
+
+## Kontext und Problemstellung
+
+Für das Projekt wird eine zentrale Authentifizierungs- und Autorisierungslösung benötigt. Die Anforderungen umfassen Single Sign-On (SSO), Rollen- und Rechtemanagement, Skalierbarkeit, Sicherheit sowie einfache Integration in bestehende und zukünftige Services.
+
+Zur Auswahl stehen:
+
+* Einsatz von **Keycloak** als Identity- und Access-Management-System
+* Entwicklung bzw. Betrieb einer **eigenen (Self-Hosted) Authentifizierungslösung**
+
+## Betrachtete Optionen
+
+* **Keycloak**
+* **Self-Hosted Auth-Lösung (Eigenentwicklung)**
+
+## Vor- und Nachteile der Optionen
+
+### Keycloak
+
+**Vorteile:**
+
+* Vollwertiges Identity-Management-System mit Unterstützung für OAuth2, OpenID Connect, SAML.
+* Integriertes Rollen-, Gruppen- und Rechtemanagement.
+* Single Sign-On (SSO) und Identity Federation (z. B. LDAP, externe Identity Provider).
+* Hoher Sicherheitsstandard durch etablierte Open-Source-Lösung.
+* Gute Skalierbarkeit und produktionsreife Architektur.
+* Spart Entwicklungszeit, da keine Eigenimplementierung nötig ist.
+
+**Nachteile:**
+
+* Zusätzliche Infrastruktur- und Betriebs-Komplexität.
+* Einarbeitung in das System notwendig.
+* Overhead für sehr kleine oder einfache Projekte.
+
+### Self-Hosted Auth-Lösung
+
+**Vorteile:**
+
+* Volle Kontrolle über Architektur, Datenhaltung und Sicherheitskonzepte.
+* Keine Abhängigkeit von externen Framework-Strukturen.
+* Schlanke Lösung möglich, wenn nur einfache Authentifizierung benötigt wird.
+
+**Nachteile:**
+
+* Hoher Entwicklungsaufwand.
+* Sicherheitsrisiken durch Eigenimplementierung (Fehleranfälligkeit).
+* Wartung, Updates und Sicherheits-Patches müssen selbst umgesetzt werden.
+* Fehlende Standardfeatures wie SSO, Federation, Token-Management.
+
+---
+
+### Entscheidungsergebnis
+
+**Gewählte Option:** **Keycloak**
+
+Keycloak wird gewählt, da es eine standardisierte, sichere und skalierbare Lösung für Authentifizierung und Autorisierung bietet. Die vorhandenen Funktionen (SSO, Rollen, Protokollstandards) reduzieren Entwicklungsaufwand und Sicherheitsrisiken erheblich.
+
+### Konsequenzen
+
+* Zusätzliche Infrastrukturkomponente im Systembetrieb.
+* Einarbeitung des Teams in Keycloak notwendig.
+* Langfristig geringerer Wartungs- und Entwicklungsaufwand.
+* Hohe Sicherheit und Skalierbarkeit der Authentifizierungsarchitektur.
+
+# 6. Architektur-Entscheidungsprotokoll (ADR): : Migration von Hochschul-GitLab zu eigenem GitHub
+
+## Kontext und Problemstellung
+
+Bisher wird das von der Hochschule bereitgestellte GitLab für Versionsverwaltung, CI/CD und Projektorganisation genutzt. Mit zunehmender Projektgröße und langfristiger Perspektive entstehen Einschränkungen durch institutionelle Abhängigkeiten, Zugriffsrechte und Infrastrukturkontrolle.
+
+Zur Auswahl stehen:
+
+* Weiterverwendung des **Hochschul-GitLab**
+* Migration zu einem **eigenen GitHub-Account / eigener GitHub-Organisation**
+
+## Betrachtete Optionen
+
+* **Hochschul-GitLab**
+* **Eigenes GitHub (Cloud-basiert)**
+
+## Vor- und Nachteile der Optionen
+
+### Hochschul-GitLab
+
+**Vorteile:**
+
+* Kostenlos nutzbar.
+* Bestehende Infrastruktur.
+* Integration in Hochschul-Accounts.
+
+**Nachteile:**
+
+* Abhängigkeit von Hochschulverwaltung und IT-Richtlinien.
+* Eingeschränkte Rechte- und Zugriffsverwaltung.
+* Kein langfristiger Betrieb nach Studienende garantiert.
+* Eingeschränkte Kontrolle über Backup, Migration und Integrationen.
+
+### Eigenes GitHub
+
+**Vorteile:**
+
+* Volle Kontrolle über Repositories, Organisation und Zugriffsrechte.
+* Unabhängigkeit von institutionellen Strukturen.
+* Hohe Verfügbarkeit und Skalierbarkeit.
+* Große Community und Ökosystem.
+* Integration mit CI/CD, Cloud-Services und DevOps-Tools.
+* Langfristige Nutzbarkeit auch nach Studien- oder Projektende.
+
+**Nachteile:**
+
+* Abhängigkeit von externem Anbieter (GitHub/Microsoft).
+* Eventuelle Kosten bei Nutzung erweiterter Features.
+
+---
+
+## Entscheidungsergebnis
+
+**Gewählte Option:** **Migration zu eigenem GitHub**
+
+Die Migration zu einem eigenen GitHub wird durchgeführt, um Unabhängigkeit von der Hochschulinfrastruktur zu erreichen, langfristige Projektstabilität zu gewährleisten und volle Kontrolle über Repositories, Zugriffe und Integrationen zu erhalten.
+
+---
+
+## Konsequenzen
+
+* Einmaliger Migrationsaufwand.
+* Aufbau einer eigenen GitHub-Organisation.
+* Langfristige Unabhängigkeit und Skalierbarkeit.
+* Professionellere Projektstruktur für zukünftige Weiterentwicklung.
+
