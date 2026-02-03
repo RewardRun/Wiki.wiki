@@ -31,8 +31,8 @@
 # Commits
 
 - Commits müssen folgende Syntax haben: `#13 Add commit message` (Falsch: `Added commit message`), wobei die Nummer das Issue kennzeichnet und die Änderung im Imperativ geschrieben ist. Die commit message sollte mit kurzen Worten beschreiben was gemacht wurde
-- Bei Commits, welche nicht zu einem Issue zuzuordnen sind, wird keine Issue Nummer und bei Hotfixes ein #Hotfix vorrangestellt (z.B. #Hotfix Fix padding) 
-- Wenn mehrere Arten von Operationen in einem Commit gemacht wurden dann mit Komma hintereinander schreiben (z.B. #13 Add commit message, #15 Refactor code)
+- Bei Commits, welche nicht zu einem Issue zuzuordnen sind, wird keine Issue Nummer und bei Hotfixes ein #Hotfix vorrangestellt (z.B. `#Hotfix Fix padding`) 
+- Wenn mehrere Arten von Operationen in einem Commit gemacht wurden dann mit Komma hintereinander schreiben (z.B. `#13 Add commit message`, `#15 Refactor code`)
 
 # Sprache
 
