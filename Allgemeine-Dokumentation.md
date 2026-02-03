@@ -11,13 +11,11 @@ Das Projekt wird mit **Next.js** für das Frontend und **Springboot** für das B
 * siehe [[Doku ADRs|Doku-ADRs]]
 
 # Welche known issues gibt es?
-- Es gibt noch kein Rollensystem.  
-=> Dadurch sind die Endpoints im Backend aktuell noch öffentlich nutzbar (wenn man weiß wie der Endpoint lautet und funktioniert)
 - Derzeit wird im Frontend eine hardcoded Karte verwendet, die genau auf das Event der MediaNight angepasst ist.  
 - Bisher sind nur UI-Texte in Englisch und Deutsch verfügbar, in der Datenbank wird aktuell nur eine Sprache verwendet.
 - Die MongoDB wird noch auf der Version 4.4.18 genutzt (wegen Problemen auf dem Server)
-- Statistiken werden noch nicht automatisch getracked 
+- Statistiken werden noch nicht automatisch getracked, sowie ausgegeben
 
 # Was würden wir anders machen?
-- Ein Rollensystem einführen (beziehungsweise höher priorisieren) um die Sicherheit zu erhöhen. 
+- Statistiken höher zu priorisieren
 - Direkt eine Karten-Library nutzen (wie Leaflet) um den Nutzern eine bessere Orientierung auf dem Eventgelände zu bieten und es flexibler für Events zu machen.
