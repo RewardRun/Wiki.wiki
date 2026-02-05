@@ -1,6 +1,6 @@
 📑 Dokumentationen
 
-- [Anforderungen](./Anforderungen))
+- [Anforderungen](./Anforderungen)
 - [Architektur- und Designentscheidungen (ADRs)](./Doku%20ADRs)
 - [Code-Dokumentation](./Doku%20Code%20Dokumentation)
 - [Git-Vorgehen](./Doku%20Git%20Vorgehen)
