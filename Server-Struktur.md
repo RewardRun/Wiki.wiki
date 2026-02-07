@@ -1,1 +1,8 @@
-<img width="761" height="852" alt="RewardRun_Architecture drawio" src="https://github.com/user-attachments/assets/ad56d38a-2a4f-471d-a9c8-c46ec3fa61ff" />
+<img width="961" height="752" alt="Infrastruktur drawio" src="https://github.com/user-attachments/assets/a5294790-eeac-4064-90c9-2805e4e669f5" />
+
+### Legende:
+Gelber Hintergrund = Server  
+Blauer Hintergrund = Github  
+Blau = Docker-Container  
+Grün = Service (läuft nicht als Container)  
+Zylinder = Datenbank  
