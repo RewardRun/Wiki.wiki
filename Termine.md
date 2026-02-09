@@ -1,10 +1,10 @@
 **Anmeldeschluss:** `22.11.2024`
-- [ ] Raumwunsch
+- [X] Raumwunsch
 
 **Redaktionelle Änderungen:** `13.12.2024`
-- [ ] Projekttitel
-- [ ] Kurzbeschreibung
-- [ ] Bild für die Website
+- [X] Projekttitel
+- [X] Kurzbeschreibung
+- [X] Bild für die Website
 
 **Werbeplakat-Upload:** `27.01.2025 8Uhr`
 
