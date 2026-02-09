@@ -7,7 +7,7 @@
 * 2 - Arbeit mit Milestones/Labels
 * 3 - Unterteilung der Anforderung (z.B. fachliche/technische Anforderungen), Verknüpfung der Anforderungen untereinander, Verlinkung mit git-Commits
 
-> Stand: 
+> Stand: Fertig 🥳
 
 ## Softwarearchitektur & Clean Code
 
@@ -45,14 +45,14 @@
 
 > Stand: 
 
-## Persistenz (Wahlpflicht) - machen wir zum teil nicht
+## Persistenz (Wahlpflicht) - machen wir nicht
 
 * 0 - keine Persistenz vorhanden
 * 2 - CRUD-Operationen für (No)SQL-DB teilweise implementiert
 * 4 - CRUD-Operationen für (No)SQL-DB implementiert & genutzt
 * 6 - DB-Operationen in Tests aufgenommen, Bereitstellung von Demo-Daten
 
-> Stand: 
+> Stand: Fertig 🥳
 
 ## Schnittstellen (Wahlpflicht)
 
@@ -70,7 +70,7 @@
 * 4 - GUI austauschbar gehalten: keine Logik im GUI-Code
 * 6 - (Potentiell) langlaufende Abfragen asynchron. Eine GUI-Operation (z.B. Speichern) ist ausreichend.
 
-> Stand: 
+> Stand: Fertig 🥳
 
 ## Abschlusspräsentation/Endabgabe
 
