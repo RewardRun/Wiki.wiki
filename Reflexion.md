@@ -26,30 +26,20 @@ Bei diesen Themen bin ich über meinen Schatten gesprungen.
 - Einbeziehen von Profilen 
 - Das nutzen von richtigen Integrationtests
 
-## Felix | fr078
-Was habe ich gelernt? 
-- Server Konfiguration / Administration
-- Umgang mit Docker Networks
-- Automatisierung von HTTPS Zertifikaten mit Lets Encrypt
-
-Wo habe ich noch Lücken? 
-- In Teilen des Programmierens bezüglich Java Spring boot und Typescript
-
-Bei diesen Themen bin ich über meinen Schatten gesprungen.
-- Feststellen, wann eine vermeintliche Lösung durch eine bessere erestzt werden kann (HTTPS über NGINX Reverse Proxy statt Tomcat aus Spring Boot)
-
-
 ## Jan | js485
 Was habe ich gelernt? 
-- Server Konfiguration
-- Nginx Reverse-Proxy Konfiguration (mit certificates und ssl)
-- Verschiedene Libraries (i18n, dexie, html5-qrcode, tailwind, eslint)
-- Kleinere Frontend Dinge (Provider, Custom Fonts)
-- docker-compose
+- Keycloak
+- Umgang mit Servern
+- Watchtower
+- Traefik
+- Grafana & Prometheus
+- Github (Wiki, Registry, Repos, Regeln, ...)
+- Eigene Domains
 
 Wo habe ich noch Lücken? 
-- Umgang mit Docker, Releases und docker-compose v.a. in Pipelines
+- Konfigurationen von Services wie z.B. Keycloak
+- Sicherheit (Wie schreibe ich die Configs im Backend oder in Keycloak so, dass sie sicher sind)
 
 Bei diesen Themen bin ich über meinen Schatten gesprungen.
-- MediaNight Organisation, Präsentation
-- Server, Reverse-Proxy
+- Server-Setup
+- User-Management
