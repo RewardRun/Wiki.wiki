@@ -68,3 +68,16 @@ Die Anforderungen sind jeweils von oben (wichtig) nach unten (unwichtig) sortier
     - Aufteilung des Backends in Services
 
 ---
+
+### Verknüpfung der Anforderungen untereinander
+1) Migration → GitHub Actions → Static Analysis
+   GitLab → GitHub → CI/CD & Qualitätsprüfungen
+2) Keycloak → Geschützte Backend-Endpunkte → Event-Bearbeitung
+   Login → API-Schutz → Nur eingeloggte User dürfen Events ändern
+3) Keycloak → Backend-Sicherheit
+   Authentifizierung → sichere Konfiguration → abgesichertes Backend
+4) Backend-/Logfile-Statistiken → Frontend-Statistiken
+   Datenerfassung → API/Logs → Anzeige in der UI
+5) Authentifizierung → Image-Upload
+   Login erforderlich → sichere Speicherung → Nutzung in Events/Belohnungen
+
