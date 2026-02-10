@@ -25,7 +25,6 @@
 - [Punkteverteilung aus SE3](./Punkteverteilung%20aus%20SE3)
 - [Termine](./Termine)
 - [Reflexion](./Reflexion)
-- [Demo](./Demo)
 
 ---
 
