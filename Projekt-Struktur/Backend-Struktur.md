@@ -3,34 +3,36 @@ src
 ├── main
 │   ├── java
 │   │   └── de
-│   │       └── rewardrun_backend        # Hauptpaket für das Backend
-│   │           ├── Controller          # Enthält die REST API Controller
-│   │           |   ├── Open             # Enthält offene Rest-Endpoints 
-│   │           |   ├── Organizer        # Enthält Event-Veranstalter Rest-Endpoints zum Erstellen und Bearbeiten
-│   │           ├── Exception           # Enthält Fehler- und Ausnahmebehandlungen
-│   │           ├── Model               # Enthält die Datenmodelle
-│   │           │   ├── Dto              # Data Transfer Objects für den Datenaustausch
-│   │           │   ├── Mapper           # Mapper-Klassen zur Umwandlung von Entitäten und DTOs
-│   │           ├── Repository          # Repositories für Datenbankzugriffe
-│   │           ├── Service             # Service Layer mit der Businesslogik
-│   │           ├── Utility             # Hilfsklassen und Utility-Funktionen
-│   │           └── RewardRunBackendApplication  # Hauptklasse zum Starten der Spring Boot Anwendung
+│   │       └── rewardrun_backend
+│   │           ├── Config                      # Configuration classes
+│   │           ├── Controller                  # REST API controllers
+│   │           │   ├── Open                     # Public endpoints
+│   │           │   └── Organizer                # Organizer-only endpoints
+│   │           ├── Exception                   # Custom exceptions
+│   │           ├── Model                       # Data models
+│   │           │   ├── Dto                      # Data transfer objects
+│   │           │   └── Mapper                   # Entity/DTO mappers
+│   │           ├── Repository                  # Database access layer
+│   │           ├── Service                     # Business logic
+│   │           ├── Utility                     # Helper classes
+│   │           └── RewardRunBackendApplication.java  # Main application class
 │   └── resources
-│       └── application.properties      # Konfigurationsdateien für Spring Boot
+│       └── application.properties              # Application configuration
 │
-└── test # sowohl positiv als auch negative Tests
+└── test                                        # Positive & negative tests
     ├── java
     │   └── de
     │       └── rewardrun_backend
-    │           ├── IntegrationTests    # Enthält Integrationstests
-    │           │   ├── Negative         # Integrationstests für die Controller
-    │           │   ├── Positive         # Integrationstests für die Services
-    │           └── UnitTests           # Enthält Unit-Tests
-    │               ├── WebLayerTests    # Unit-Tests für die Open/Organizer-Controller
-    │               ├── Mapper           # Unit-Tests für die Mapper-Klassen
-    │               ├── Service          # Unit-Tests für die Services
-    │               ├── Utility          # Unit-Tests für die Utility-Klassen
-    │               ├── Config           # Unit-Tests für die Configuration
+    │           ├── IntegrationTests            # Integration tests
+    │           │   ├── Negative
+    │           │   └── Positive
+    │           └── UnitTests                   # Unit tests
+    │               ├── Config                   # Test configuration
+    │               ├── Mapper                   # Mapper tests
+    │               ├── Service                  # Service layer tests
+    │               ├── Utility                  # Utility tests
+    │               └── WebLayerTests            # Controller tests
+    │                   └── Open
     └── resources
-        └── test-application.properties  # Konfiguration für Tests
+        └── test-application.properties         # Test configuration
 ```
