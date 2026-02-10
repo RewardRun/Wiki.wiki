@@ -1,8 +1,50 @@
 # Was macht das Projekt?  
 RewardRun ist eine Webanwendung, die es Event-Besuchern ermöglicht, QR-Codes zu scannen, um Belohnungen freizuschalten und ihre Fortschritte zu verfolgen. Veranstalter können eigene Events erstellen, QR-Codes generieren und Statistiken über die gescannten Codes einsehen. Das Projekt bietet eine interaktive Möglichkeit, Events zu gestalten und Besucher zu motivieren, das Gelände zu erkunden.
 
-# Wie wird es gestartet? 
-Das Projekt wird mit **Next.js** für das Frontend und **Springboot** für das Backend umgesetzt. Die Anwendung kann entweder auf einem traditionellen Server oder in einer **Docker-Umgebung** betrieben werden. Genauere Angaben zum Starten der Anwendung sind in der ReadME zu finden.
+# Wie wird es gestartet?
+
+Das Projekt wird mit **Next.js** für das Frontend und **Spring Boot** für das Backend umgesetzt.  
+Die Anwendung kann entweder lokal über Frontend und Backend oder über eine **Docker-Umgebung** gestartet werden.
+
+## Option 1: Frontend & Backend lokal starten
+
+### 1. Backend starten
+Zuerst das Backend-Repository klonen und starten:
+```bash
+git clone https://github.com/RewardRun/Backend.git
+cd backend
+./gradlew clean build
+./gradlew bootRun --args='--spring.profiles.active=dev'
+```
+Zugriff über: [http://localhost:8080/swagger-ui/index.html#/](http://localhost:8080/swagger-ui/index.html#/)  
+Für mehr Informationen siehe [Backend](https://github.com/RewardRun/Backend)
+
+### 2. Frontend starten
+Danach das Frontend klonen und starten:
+```bash
+git clone https://github.com/RewardRun/Frontend.git
+cd frontend
+npm install
+npm run dev
+```
+Zugriff über [https://localhost:3000/](https://localhost:3000/)  
+Für mehr Informationen siehe [Frontend](https://github.com/RewardRun/Frontend)
+
+### 3. Keycloak starten
+Zusätzlich muss Keycloak gestartet werden:
+```bash
+docker run -p 127.0.0.1:8443:8080 -e KC_BOOTSTRAP_ADMIN_USERNAME=admin -e KC_BOOTSTRAP_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:26.5.3 start-dev
+```
+Außerdem muss die realm-export.json des Compose-Repositories über den Admin Zugriff auf [http://localhost:8443/admin/master/console/](http://localhost:8443/admin/master/console/) (user: admin, passwort: admin) als realm `rewardrun` importiert werden.
+
+## Option 2: Start über Docker Compose (empfohlen)
+
+Alternativ kann die gesamte Anwendung über Docker Compose gestartet werden. In diesem Fall wird die Keycloak Konfiguration automatisch importiert und es werden Demo-Daten in die MongoDB eingefügt.  
+Die notwendigen Schritte und Befehle befinden sich in der README des [Compose-Repositories](https://github.com/RewardRun/Compose):
+```bash
+git clone https://github.com/RewardRun/Compose.git
+```
+Weitere Informationen zum Starten der Container sind in der dortigen [README](https://github.com/RewardRun/Compose/blob/main/README.md) beschrieben.
 
 # Was waren die Hauptarchitektur-Entscheidungen und -Prinzipen, und wie wurden diese umgesetzt?
 * **Schichtbasierte Architektur**, da sie eine gute Balance zwischen Verständlichkeit, Wartbarkeit und Entwicklungsaufwand bietet. Es passt gut zu unserem Technologie-Stack mit Nextjs, Tailwind CSS, Spring Boot und MongoDB.
