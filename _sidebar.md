@@ -7,7 +7,6 @@
 - [Schnittstellen](./Doku%20Schnittstellen)
 - [SOLID-Prinzipien](./Doku%20SOLID%20Prinzip)
 - [gitlab-ci.yml Dokumentation](./Doku-gitlab-ci.yml)
-- [Docker Dokumentation](./Docker)
 - [Allgemeine Dokumentation](./Allgemeine%20Dokumentation)
 
 ---
