@@ -10,6 +10,5 @@ title: Backend Diagramme
 
 ## UML-Class-Diagram:
 
-![UML-Class-Diagram.drawio](uploads/9370b2048377ba450529c7f023ea3ebd/rewardrun_backend.drawio.png)
-
+<img width="5888" height="3584" alt="Klassendiagramm_RewardRun" src="https://github.com/user-attachments/assets/ff63f49b-b2af-4ad3-9cb5-492382fc1a1c" />
 
