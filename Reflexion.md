@@ -12,19 +12,21 @@ Wo habe ich noch Lücken?
 
 ## Niklas | nk150
 Was habe ich gelernt? 
-- Richtige Integrationtests zu erstellen
-- Nutzen von Profilen in SpringBoot 
-- Eigenständiges Konfigurieren von einer SpringBoot Application
+- Das Erstellen von Web Layer Tests
+- Vertiefung des Spring Boot Wissens
+- GitHub Actions kennengelernt
+- Semgrep
+- SpringBoot Config Server
 
 Wo habe ich noch Lücken? 
 - Ich habe gemerkt, dass ich Lücken im Bereich Server einrichten hab
-- Wie genau unterschiedliche Profile genutzt werden können
-- Wie man richtig eine CI-Pipline einstellt für Images
+- Einrichtung von Sicherheitsconfigs
+- Einfügen von SpringBoot Config Server mit einem env key
+- Hinzufügen von KeyCloak
  
 Bei diesen Themen bin ich über meinen Schatten gesprungen.
-- Das nutzen von mehreren Controllern und Repositories im Backend
-- Einbeziehen von Profilen 
-- Das nutzen von richtigen Integrationtests
+- GitHub Actions
+- Überarbeitung der Backendstruktur
 
 ## Jan | js485
 Was habe ich gelernt? 
