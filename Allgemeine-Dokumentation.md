@@ -21,9 +21,19 @@ Für mehr Informationen siehe [Backend](https://github.com/RewardRun/Backend)
 
 ### 2. Frontend starten
 Danach das Frontend klonen und starten:
+
 ```bash
 git clone https://github.com/RewardRun/Frontend.git
 cd frontend
+
+# .env.dev Datei erstellen mit folgenden Variablen:
+NEXT_PUBLIC_API_URL_CLIENT="http://localhost:8080/api/v1"
+NEXT_PUBLIC_API_URL_SERVER="http://localhost:8080/api/v1"
+NEXT_PUBLIC_KEYCLOAK_URL="http://localhost:8443"
+NEXT_PUBLIC_KEYCLOAK_REALM="rewardrun"
+NEXT_PUBLIC_KEYCLOAK_CLIENT_ID="rewardrun-frontend"
+NEXT_PUBLIC_QR_CODE_URL="http://localhost:3000/"
+
 npm install
 npm run dev
 ```
