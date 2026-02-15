@@ -61,53 +61,122 @@ Gewählte Option: **Tailwind CSS**, da es eine gute Balance aus Benutzerfreundli
 
 ## Kontext und Problemstellung
 
-Wir müssen eine geeignete Software-Architektur für unser neues Projekt auswählen. Das Projekt nutzt React mit Tailwind CSS, Spring Boot mit Java und eine MongoDB-Datenbank. Die Hauptkriterien für die Wahl der Architektur sind Entwicklungsaufwand und Performance.
+Wir müssen eine geeignete Software-Architektur für unser neues Projekt auswählen.  
+Das Projekt nutzt React mit Tailwind CSS, Spring Boot mit Java und eine MongoDB-Datenbank.  
+
+Die Hauptkriterien für die Wahl der Architektur sind:
+
+- Entwicklungsaufwand  
+- Performance  
+- Skalierbarkeit  
+- Wartbarkeit  
+- Zukunftssicherheit (insbesondere im Hinblick auf ein Login- und Benutzersystem)
+
+---
 
 ## Betrachtete Optionen
 
-* Microservice-Architektur
-* Microkernel-Architektur
-* Schichtbasierte Architektur
+* Microservice-Architektur  
+* Microkernel-Architektur  
+* Schichtbasierte Architektur  
+
+---
 
 ## Vor- und Nachteile der Optionen
 
 ### Microservice-Architektur
+
 **Vorteile:**
-- Hohe Skalierbarkeit und Flexibilität
-- Klare Trennung von Verantwortlichkeiten und Services, was die Wartbarkeit verbessert.
+
+- Hohe Skalierbarkeit und Flexibilität  
+- Klare Trennung von Verantwortlichkeiten durch eigenständige Services  
+- Einzelne Services können unabhängig entwickelt, getestet und deployed werden  
+- Gute Eignung für wachsende Systeme  
+- Sicherheitskritische Komponenten (z. B. Login) können isoliert betrieben werden  
 
 **Nachteile:**
-- Komplexes Management
-- Höherer Entwicklungs- und Wartungsaufwand durch verteilte Systeme.
+
+- Komplexeres Management verteilter Systeme  
+- Höherer initialer Entwicklungs- und Infrastrukturaufwand  
+- Notwendigkeit von API-Gateway, Monitoring, Logging und CI/CD  
+
+---
 
 ### Microkernel-Architektur
+
 **Vorteile:**
-- Modularität, da Kernfunktionalitäten im Microkernel liegen und Erweiterungen als Plugins implementiert werden.
-- Flexibilität und Anpassbarkeit durch einfache Erweiterbarkeit.
+
+- Modularität durch klaren Kern und Erweiterungen (Plugins)  
+- Gute Erweiterbarkeit  
+- Flexibilität bei funktionalen Erweiterungen  
 
 **Nachteile:**
-- Kann zu Performanceproblemen führen, wenn zu viele Plugins verwendet werden.
-- Höhere Komplexität bei der Implementierung und Integration von Erweiterungen.
+
+- Kann zu Performanceproblemen führen, wenn viele Plugins eingebunden werden  
+- Höhere Komplexität bei der Implementierung  
+- Weniger geeignet für stark verteilte Webanwendungen  
+
+---
 
 ### Schichtbasierte Architektur
+
 **Vorteile:**
-- Einfache Struktur und leicht verständlich.
-- Trennung der Verantwortlichkeiten in klare Schichten
-- Gute Wartbarkeit und Testbarkeit durch klar definierte Schnittstellen zwischen den Schichten.
+
+- Einfache und leicht verständliche Struktur  
+- Klare Trennung der Verantwortlichkeiten in Präsentations-, Geschäfts- und Datenschicht  
+- Gute Wartbarkeit und Testbarkeit  
+- Geringerer Startaufwand  
 
 **Nachteile:**
-- Kann zu starren Strukturen führen, die schwer anzupassen sind, wenn sich die Anforderungen ändern.
-- Nicht so flexibel und skalierbar wie Microservices.
+
+- Geringere Skalierbarkeit im Vergleich zu Microservices  
+- Kann bei wachsendem Projekt zu einem schwer wartbaren Monolithen führen  
+- Weniger flexibel bei größeren Erweiterungen  
+
+---
 
 ## Entscheidungsergebnis
 
-Gewählte Option: **Schichtbasierte Architektur**, da sie eine gute Balance zwischen Verständlichkeit, Wartbarkeit und Entwicklungsaufwand bietet. Es passt gut zu unserem Technologie-Stack mit React, Tailwind CSS, Spring Boot und MongoDB.
+Gewählte Option: **Microservice-Architektur (in Umsetzung)**  
+
+Ursprünglich wurde eine schichtbasierte Architektur gewählt.  
+Aufgrund wachsender Anforderungen – insbesondere durch ein geplantes **User-Login- und Authentifizierungssystem** – haben wir uns jedoch entschieden, auf eine Microservice-Architektur umzustellen.
+
+Die Umsetzung befindet sich aktuell noch in Bearbeitung.
+
+### Begründung für die Entscheidung
+
+Das geplante Login-System erfordert:
+
+- Authentifizierung (z. B. Token-basierte Verfahren wie JWT)  
+- Benutzerverwaltung  
+- Rollen- und Rechteverwaltung  
+- Erweiterbarkeit (z. B. Social Login, MFA, API-Zugriffe)  
+
+Durch die Auslagerung in einen eigenen **Auth-Service** ergeben sich folgende Vorteile:
+
+- Sicherheitskritische Logik ist isoliert  
+- Separate Skalierung bei hoher Login-Last möglich  
+- Bessere Wartbarkeit und klare Verantwortlichkeiten  
+- Erweiterungen können ohne Eingriff in andere Services erfolgen  
+
+Zusätzlich ermöglicht die Microservice-Architektur:
+
+- Unabhängige Skalierung einzelner Komponenten  
+- Parallele Entwicklung durch mehrere Teams  
+- Bessere Anpassbarkeit bei zukünftigen Erweiterungen (Mobile App, externe APIs, Analytics etc.)
+
+---
 
 ## Konsequenzen
 
-- Das Projekt wird klar strukturierte Schichten haben.
-- Das Team kann sich auf die Entwicklung und Verbesserung einzelner Schichten konzentrieren, ohne sich um die Komplexität einer Microservice-Architektur kümmern zu müssen.
-- Die Entscheidung ermöglicht eine einfachere Integration und Handhabung unseres aktuellen Technologie-Stacks, ohne dass umfangreiche zusätzliche Tools oder Frameworks benötigt werden.
+- Das Projekt wird in mehrere eigenständige Services aufgeteilt (z. B. Auth-Service, User-Service, Data-Service).  
+- Einführung eines API-Gateways zur zentralen Steuerung der Anfragen.  
+- Einrichtung von Monitoring, Logging und Fehlertracking.  
+- Containerisierung (z. B. Docker) wird empfohlen.  
+- Höherer initialer Aufwand, jedoch bessere langfristige Skalierbarkeit und Wartbarkeit.  
+
+Die Entscheidung unterstützt eine zukunftssichere und skalierbare Architektur, insbesondere im Hinblick auf das geplante Login- und Benutzersystem.
 
 ---
 
