@@ -68,7 +68,7 @@ Weitere Informationen zum Starten der Container sind in der dortigen [README](ht
 - Statistiken werden noch nicht automatisch getracked, sowie ausgegeben
 - Wenn die Anwendung mit docker-compose.local.yml gestartet wird, kann man derzeit keine Events erstellen
 - Wenn die Anwendung mit docker-compose.yml gestartet wird, existiert aktuell ein Fehler, welcher scheinbar ein endless redirect loop auslöst nach dem Sign UP
-- - Wenn die Anwendung gestartet wird, kann man derzeit als eingeloggter User nicht auf die Homepage (/de/home) zugreifen (man muss sich vorher ausloggen
+- Wenn die Anwendung gestartet wird, kann man derzeit als eingeloggter User nicht auf die Homepage (/de/home) zugreifen (man muss sich vorher ausloggen
 
 # Was würden wir anders machen?
 - Statistiken höher zu priorisieren
