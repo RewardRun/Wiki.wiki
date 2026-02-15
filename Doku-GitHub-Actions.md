@@ -20,7 +20,7 @@ Diese Dokumentation beschreibt die GitHub Actions CI/CD Pipelines für das Rewar
 
 ## Übersicht
 
-Das Projekt verwendet **GitHub Actions** für CI/CD und besteht aus zwei separaten Repositories:
+Das Projekt verwendet **GitHub Actions** und besteht aus zwei separaten Repositories:
 - **RewardRun/Backend** (Java/Spring Boot)
 - **RewardRun/Frontend** (TypeScript/Next.js)
 
