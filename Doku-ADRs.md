@@ -222,6 +222,8 @@ Gewählte Option: **TypeScript**, da es eine bessere Typensicherheit, Wartbarkei
 - Das Projekt wird von der Typüberprüfung profitieren, was zu weniger Laufzeitfehlern und höherer Codequalität führt.
 - Das Team wird etwas Zeit investieren müssen, um sich in TypeScript einzuarbeiten, wird jedoch langfristig von den Vorteilen in Bezug auf Wartbarkeit und Produktivität profitieren.
 
+---
+
 # 4. Architektur-Entscheidungsprotokoll (ADR): Entscheidung zwischen Next.js und React
 
 ## Kontext und Problemstellung
@@ -267,6 +269,8 @@ Wir müssen uns entscheiden, ob wir Next.js oder reines React für unser neues W
 - Das Team wird sich mit den zusätzlichen Konzepten von Next.js (z. B. SSR, SSG, ISR) vertraut machen müssen.
 - Die Entwicklung von SEO-freundlichen und performanten Anwendungen wird durch die Funktionen von Next.js erleichtert.
 - Der initiale Overhead wird durch langfristige Wartbarkeit und Skalierbarkeit ausgeglichen.
+
+---
 
 # 5. Architektur-Entscheidungsprotokoll (ADR):  Entscheidung zwischen Keycloak und Self-Hosted Authentifizierungslösung
 
