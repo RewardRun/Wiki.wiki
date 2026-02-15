@@ -1,4 +1,4 @@
-# Dokumentation zur CI/CD Pipeline (GitHub Actions)
+# Dokumentation zu GitHub Actions
 
 Diese Dokumentation beschreibt die GitHub Actions CI/CD Pipelines für das RewardRun-Projekt. Die Pipelines sind in separate Workflows für Backend und Frontend aufgeteilt und umfassen Build, Test, Security Scanning, Versioning und Release-Management.
 
