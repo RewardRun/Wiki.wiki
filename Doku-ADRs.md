@@ -268,8 +268,6 @@ Wir müssen uns entscheiden, ob wir Next.js oder reines React für unser neues W
 - Die Entwicklung von SEO-freundlichen und performanten Anwendungen wird durch die Funktionen von Next.js erleichtert.
 - Der initiale Overhead wird durch langfristige Wartbarkeit und Skalierbarkeit ausgeglichen.
 
-# Architektur-Entscheidungsprotokolle (ADR)
-
 # 5. Architektur-Entscheidungsprotokoll (ADR):  Entscheidung zwischen Keycloak und Self-Hosted Authentifizierungslösung
 
 ## Kontext und Problemstellung
